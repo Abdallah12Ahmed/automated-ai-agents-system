@@ -1,0 +1,9 @@
+feedparser
+requests
+supabase
+google-genai
+pydantic
+python-dotenv
+google-auth
+google-auth-oauthlib
+google-api-python-client
