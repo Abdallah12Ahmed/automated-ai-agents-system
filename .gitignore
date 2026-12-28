@@ -217,6 +217,10 @@ tempCodeRunnerFile.py
 # Marimo
 marimo/_static/
 marimo/_lsp/
+
+# Google Calendar OAuth
+credentials.json
+token.json
 __marimo__/
 
 # Streamlit
